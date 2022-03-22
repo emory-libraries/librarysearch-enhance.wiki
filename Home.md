@@ -21,7 +21,7 @@ This GitHub repository is dedicated solely to receiving, reviewing, and monitori
 
 You can [sign up](https://github.com/join) for a free personal account here.
 
-If you do not want to create a GitHub account, you can still view the enhancement requests that others have submitted. Please note that if you don't have an account, you can't submit or comment.  
+If you do not want to create a GitHub account, you can still view the enhancement requests that others have submitted. Please note that if you don't have an account, you can't submit requests directly through GitHub, comment, or subscribe to notifications. We are working to develop an email-based method for users to submit requests outside of GitHub. 
 
 **Already a GitHub User?**
 
@@ -34,14 +34,18 @@ Go to the [Issues](https://github.com/emory-libraries/product-enhance/issues) se
 <img width="886" alt="Screen Shot 2022-03-01 at 1 43 22 PM" src="https://user-images.githubusercontent.com/13855987/156229632-656e165d-1cbe-45bc-95f9-74b190a96c00.png">
 
 Next to Feature Request, click on **Get started**.
+
 <img width="887" alt="Screen Shot 2022-03-01 at 1 44 47 PM" src="https://user-images.githubusercontent.com/13855987/156229903-4efa1aca-ee9f-443f-9054-57af98003560.png">
 
 Add a title for your request.
 
 Review the information in the template and edit the starter text to provide your responses.
 
-Using the GitHub editor toolbar, you can add basic formatting and links to your text. GitHub uses Markdown for basic formatting ([learn more here](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)). You can switch between Write and Preview tabs to preview your entries before you save your changes. 
+Using the GitHub editor toolbar, you can add basic formatting and links to your text. [Learn more about additional formatting options here](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). You can switch between Write and Preview tabs to preview your entries before you save your changes.
+
+
 <img width="801" alt="Screen Shot 2022-03-01 at 2 08 18 PM" src="https://user-images.githubusercontent.com/13855987/156232899-1365ae49-cbc2-402d-bde8-b37d0f07c96b.png">
+
 
 Note: you can also drag and drop screenshots directly into the text area. 
 
