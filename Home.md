@@ -49,7 +49,7 @@ Using the GitHub editor toolbar, you can add basic formatting and links to your 
 
 Note: you can also drag and drop screenshots directly into the text area. 
 
-When you have entered the information for your feature request, look at the right sidebar and click on Projects. 
+When you have entered the information for your feature request, look at the right sidebar and click on **Projects**. 
 
 Click on **Enhancement Requests** to select it. This will assign your submission to the correct queue for review.
 
