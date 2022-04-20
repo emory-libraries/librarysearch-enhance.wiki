@@ -101,6 +101,10 @@ NOTE: if you are adding a comment to a request you submitted, **be careful not t
 
 <img width="922" alt="Screen Shot 2022-03-22 at 8 46 50 AM" src="https://user-images.githubusercontent.com/13855987/159485436-7b45dde6-aaad-4d9a-8090-6daabef8a27f.png">
 
+## How We Prioritize Requests
+LTDS Program Managers and Technology Teams review and score enhancement requests based on a Value + Complexity model. Each Program Manager continually reviews incoming requests against the associated products' short and long-term roadmaps. Smaller enhancement requests that bring value without high complexity ("quick wins") may be prioritized for development within a shorter time frame than larger enhancements that require a long-term development project.
+
+LTDS will also begin piloting an annual process to allow product users to rank their most wanted enhancements, similar to how we vote for features in ExLibris products.
 
 
 
