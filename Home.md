@@ -14,7 +14,7 @@ We recommend having a grasp on the following terms to make it easier to navigate
 ## About this Repository
 This GitHub repository is dedicated solely to receiving, reviewing, and monitoring enhancement requests submitted by product users. LTDS provides this information in a freely accessible platform to enable greater insight into the product development process.
 
-## How to submit enhancement requests
+## How to Submit Enhancement Requests
 
 ### GitHub Accounts
 **Don't Have a GitHub Account?**
@@ -27,7 +27,7 @@ If you do not want to create a GitHub account, you can still view the enhancemen
 
 Because this is a public repository, you can simply sign into your existing account and create a new issue in this repository. You do not have to be a contributor or committer to submit enhancement requests. As a GitHub user, you can also add comments to other users' enhancement requests. 
 
-### Creating a a new enhancement request (aka Github "issue")
+### Creating a New Enhancement Request (aka Github "issue")
 
 Go to the [Issues](https://github.com/emory-libraries/product-enhance/issues) section of the repository and click **New Issue**.
 
@@ -47,13 +47,8 @@ Using the GitHub editor toolbar, you can add basic formatting and links to your 
 <img width="801" alt="Screen Shot 2022-03-01 at 2 08 18 PM" src="https://user-images.githubusercontent.com/13855987/156232899-1365ae49-cbc2-402d-bde8-b37d0f07c96b.png">
 
 
+
 Note: you can also drag and drop screenshots directly into the text area. 
-
-When you have entered the information for your feature request, look at the right sidebar and click on **Projects**. 
-
-Click on **Enhancement Requests** to select it. This will assign your submission to the correct queue for review.
-
-<img width="299" alt="Screen Shot 2022-03-01 at 1 51 27 PM" src="https://user-images.githubusercontent.com/13855987/156230638-ae71b427-a984-4f75-a585-3a9c65f4378d.png">
 
 Finally, click **Submit new issue** to submit your request.
 
@@ -69,7 +64,7 @@ If you need to make changes after you've submitted your request, navigate back t
 You can edit the Title of your request by typing in the new text and clicking **Save**.
 
 
-### Monitoring the status of a request
+### Monitoring the Status of a Request
 
 **Project Board Columns:**
 
